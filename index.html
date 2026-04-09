@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matej Sandor</title>
+  <meta name="description" content="Matej Sandor — PhD Student in Computer Science">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="container">
+      <a href="#" class="nav-brand">Matej Sandor</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li>
+          <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+            <span class="icon-moon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            <span class="icon-sun"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></span>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <!-- About -->
+    <section id="about" class="about">
+      <div class="about-grid">
+        <img src="assets/profile.jpg" alt="Matej Sandor" class="profile-photo">
+        <div class="about-content">
+          <h1>Matej Sandor</h1>
+          <p class="title">PhD Student in Machine Learning Systems</p>
+          <p class="bio">
+            Hey, I'm Matej! I'm a 2nd year PhD student in the Machine Learning Systems CDT at
+            The University of Edinburgh, working with <a href="https://luomai.github.io/">Dr. Luo Mai</a>.
+          </p>
+          <ul class="social-links">
+            <li>
+              <a href="mailto:matej.sandor@ed.ac.uk" aria-label="Email">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                Email
+              </a>
+            </li>
+            <li>
+              <a href="https://scholar.google.com/" target="_blank" rel="noopener" aria-label="Google Scholar">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14l-8-5.5L12 2l8 6.5z"/><circle cx="12" cy="17" r="5"/></svg>
+                Scholar
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/matejsandor" target="_blank" rel="noopener" aria-label="GitHub">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65S8.93 17.38 9 18v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                GitHub
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research -->
+    <section id="research">
+      <h2 class="section-title">Research</h2>
+      <p>
+        I work on the intersection of <strong>machine learning</strong> and <strong>distributed systems</strong>.
+        My research focuses on building cost efficient, scalable, and reliable infrastructure for training and deployment of <strong>large language models</strong>.
+        I address system-level challenges in performance optimization and resource scheduling to support modern LLM workloads at scale.
+      </p>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+      <h2 class="section-title">Education</h2>
+      <ul class="edu-list">
+        <li class="edu-item">
+          <div class="edu-degree">PhD in Machine Learning Systems</div>
+          <div class="edu-details">The University of Edinburgh &middot; 2024 &ndash; Present</div>
+        </li>
+        <li class="edu-item">
+          <div class="edu-degree">BSc in Artificial Intelligence & Computer Science</div>
+          <div class="edu-details">The University of Edinburgh &middot; 2020 &ndash; 2024</div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Publications -->
+    <section id="publications">
+      <h2 class="section-title">Publications</h2>
+      <ul class="pub-list">
+
+        <li class="pub-item">
+          <div class="pub-title"><a href="#">BatchGen: Architecture for Scalable and Efficient Batch Inference</a></div>
+          <div class="pub-authors">Tairan Xu*, Leyang Xue*, Zhan Lu, Jinfu Deng, Hongyang Xiao, Yinsicheng Jiang, Congjie He, <strong>Matej Sandor</strong>, Le Xu, Luo Mai</div>
+          <div class="pub-venue">OSDI 2026</div>
+        </li>
+
+      </ul>
+    </section>
+
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Matej Sandor</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const toggle = document.getElementById('theme-toggle');
+      const stored = localStorage.getItem('theme');
+
+      if (stored) {
+        document.documentElement.setAttribute('data-theme', stored);
+      }
+
+      toggle.addEventListener('click', function () {
+        const current = document.documentElement.getAttribute('data-theme');
+        let next;
+
+        if (current) {
+          next = current === 'dark' ? 'light' : 'dark';
+        } else {
+          // No explicit theme set — check system preference
+          const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          next = prefersDark ? 'light' : 'dark';
+        }
+
+        document.documentElement.setAttribute('data-theme', next);
+        localStorage.setItem('theme', next);
+      });
+    })();
+  </script>
+
+</body>
+</html>
